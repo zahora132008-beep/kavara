@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KAVARA — Book a private viewing</title>
+<meta name="description" content="Chapter five of KAVARA: one car, one room, no showroom lighting.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27%2307070a%27/%3E%3Ctext x=%2716%27 y=%2723%27 font-family=%27Helvetica,Arial%27 font-size=%2719%27 font-weight=%27bold%27 fill=%27%23f2efe9%27 text-anchor=%27middle%27%3EK%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<noscript><style>.veil{display:none}</style></noscript>
+</head>
+<body class="page-viewing" data-chapter="05">
+
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="veil is-cover" id="veil" aria-hidden="true">
+  <div class="veil__half veil__half--l"></div>
+  <div class="veil__half veil__half--r"></div>
+  <div class="veil__text">
+    <span class="veil__num">05</span>
+    <span class="veil__line">The last page is a door. We leave it open.</span>
+  </div>
+</div>
+
+<header class="nav">
+  <a class="brand" href="index.html" aria-label="KAVARA, home">
+    <span class="brand__mark">K</span><span class="brand__word">KAVARA</span>
+  </a>
+  <nav class="nav__links" aria-label="Chapters">
+    <a href="frames.html">Frames</a>
+    <a href="signature.html">Signature</a>
+    <a href="numbers.html">Numbers</a>
+  </nav>
+  <a class="btn btn--ghost" href="viewing.html">Book a viewing</a>
+</header>
+
+<main id="main">
+
+  <section class="chapter" id="book">
+    <div class="ghost" aria-hidden="true">05</div>
+    <p class="label" data-reveal>05 — The viewing</p>
+    <h2 class="display book__title" data-reveal>Book a<br>private viewing</h2>
+    <p class="book__sub" data-reveal>One car, one room, no showroom lighting. We will leave the lights low and let you decide.</p>
+    <form class="form" novalidate>
+      <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name" placeholder="Your name"></div>
+      <div class="field"><label for="f-mail">Email</label><input id="f-mail" name="email" type="email" autocomplete="email" placeholder="you@example.com"></div>
+      <div class="field"><label for="f-night">Which night</label>
+        <select id="f-night" name="night">
+          <option>Thursday, after dark</option>
+          <option>Friday, after dark</option>
+          <option>Saturday, after dark</option>
+        </select>
+      </div>
+      <button class="btn btn--solid" type="submit">Request a viewing</button>
+      <p class="form__note">Demo page. Nothing is sent anywhere — this is a portfolio piece, not a real atelier.</p>
+      <p class="form__done">Request noted. In a real build this is where the email would go out.</p>
+    </form>
+  </section>
+
+  <section class="chapter">
+    <p class="label" data-reveal>Back to the beginning</p>
+    <h2 class="display chapter__title" data-reveal>Start the<br>night again</h2>
+    <p class="chapter__lede" data-reveal>Five chapters, one car, one road. If you came in halfway, the story starts at the top.</p>
+    <div class="cards">
+      <a class="card" href="index.html" data-reveal data-num="01" data-line="It starts at 02:40, on a road with no lights.">
+        <span class="card__n">01</span>
+        <h3 class="card__t">The arrival</h3>
+        <p class="card__d">Where the night starts, and the line we built the car around.</p>
+      </a>
+      <a class="card" href="frames.html" data-reveal data-num="02" data-line="Four nights. One machine. No retouch.">
+        <span class="card__n">02</span>
+        <h3 class="card__t">The frames</h3>
+        <p class="card__d">Five photographs out of four hundred.</p>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <span>&copy; 2026 KAVARA</span>
+  <span>Fictional marque — portfolio demo</span>
+  <span>Cairo · 30.04° N</span>
+</footer>
+
+<div class="rail" aria-label="Chapters">
+  <a href="index.html" data-num="01" data-line="It starts at 02:40, on a road with no lights." aria-label="01 The arrival"></a>
+  <a href="frames.html" data-num="02" data-line="Four nights. One machine. No retouch." aria-label="02 The frames"></a>
+  <a href="signature.html" data-num="03" data-line="Close enough to see what was cut." aria-label="03 Signature"></a>
+  <a href="numbers.html" data-num="04" data-line="Then the numbers have to agree." aria-label="04 Numbers"></a>
+  <a href="viewing.html" data-num="05" data-line="The last page is a door. We leave it open." aria-label="05 The viewing"></a>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
